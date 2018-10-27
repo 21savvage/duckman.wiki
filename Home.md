@@ -1,0 +1,2 @@
+hey welcome to my wiki ![bitmoji](https://render.bitstrips.com/v2/cpanel/4c26f880-4fba-40d2-af7e-6556ba1f6ff1-7a4a4241-dd7b-4945-96ff-aaba773b19f1-v1.png?transparent=1&palette=1&width=246) my name is Andy Lakic its . fun writing a wiki ![bitmoji](https://render.bitstrips.com/v2/cpanel/60065a1d-f894-4f37-b480-3609c4cd8b5b-7a4a4241-dd7b-4945-96ff-aaba773b19f1-v1.png?transparent=1&palette=1&width=246)
+
